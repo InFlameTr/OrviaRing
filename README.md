@@ -4,7 +4,9 @@
 
 Hold **Option + Space**, point at a shortcut and release Space to run it. Tap instead to select with a click. Escape cancels.
 
-**Availability** · The macOS build is in private testing on Apple Silicon with macOS 14 or later. Public downloads are pending. Windows is planned. This repository hosts product notes and issue reports. It contains no installer or app source code.
+**[Download 1.9.1 Beta 1](https://github.com/InFlameTr/OrviaRing/releases/tag/v1.9.1-beta.1)** · Apple Silicon (M series), macOS 14 or later. Intel and Windows are unsupported.
+
+This test build uses an ad hoc signature. It has no Apple-verified developer identity or notarization. macOS may block launch. [Apple security guidance](https://support.apple.com/en-us/102445)
 
 ## Build your ring
 
@@ -18,6 +20,6 @@ Hold **Option + Space**, point at a shortcut and release Space to run it. Tap in
 
 ## First use
 
-Once a verified DMG is available in Releases, open it and drag Orvia Ring into Applications. Launch it there and open Settings from the menu bar. Start with one app shortcut. Export a settings backup before upgrading or importing a layout.
+Open the DMG from Releases and drag Orvia Ring into Applications. Launch it there and open Settings from the menu bar. Start with one app shortcut. Export a settings backup before upgrading or importing a layout.
 
 If the ring does not open, check the trigger in Settings for conflicts. For keyboard or window actions, review [permissions](PRIVACY.md). To report a bug, include your macOS version and a minimal example. Remove personal paths, addresses and screenshots containing private information.
