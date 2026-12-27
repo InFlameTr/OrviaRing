@@ -1,12 +1,18 @@
+[![Orvia Ring](docs/img/banner.png)](https://inflametr.github.io/OrviaRing/)
+
 # Orvia Ring
 
-[🇹🇷 Türkçe](README.tr.md) · [Privacy & permissions](PRIVACY.md)
+**[Try all five designs](https://inflametr.github.io/OrviaRing/)** · [Give feedback](https://github.com/InFlameTr/OrviaRing/issues/new/choose) · [Türkçe](README.tr.md) · [Privacy & permissions](PRIVACY.md)
 
 Hold **Option + Space**, point at a shortcut and release Space to run it. Tap instead to select with a click. Escape cancels.
 
-**[Download 1.9.1 Beta 1](https://github.com/InFlameTr/OrviaRing/releases/tag/v1.9.1-beta.1)** · Apple Silicon (M series), macOS 14 or later. Intel and Windows are unsupported.
+**[Download 1.9.1 Beta 1](https://github.com/InFlameTr/OrviaRing/releases/download/v1.9.1-beta.1/OrviaRing-1.9.1-Beta1-36-arm64.dmg)** · [Release notes](https://github.com/InFlameTr/OrviaRing/releases/tag/v1.9.1-beta.1) · Apple Silicon (M series), macOS 14 or later. Intel and Windows are unsupported.
 
 This test build uses an ad hoc signature. It has no Apple-verified developer identity or notarization. macOS may block launch. [Apple security guidance](https://support.apple.com/en-us/102445)
+
+Classic | Minimal | Floating | Outline | Glass
+:---: | :---: | :---: | :---: | :---:
+[![Classic](docs/img/Classic-0.webp)](https://inflametr.github.io/OrviaRing/?style=Classic) | [![Minimal](docs/img/Minimal-0.webp)](https://inflametr.github.io/OrviaRing/?style=Minimal) | [![Floating](docs/img/Floating-0.webp)](https://inflametr.github.io/OrviaRing/?style=Floating) | [![Outline](docs/img/Outline-0.webp)](https://inflametr.github.io/OrviaRing/?style=Outline) | [![Glass](docs/img/Glass-0.webp)](https://inflametr.github.io/OrviaRing/?style=Glass)
 
 ## Build your ring
 

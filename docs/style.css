@@ -1,0 +1,50 @@
+*{box-sizing:border-box}
+:root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#111c40;background:#fafbff;scroll-behavior:smooth}
+body,h1,h2,p,figure{margin:0}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:#4435aa}
+.wrap{width:min(1150px,89%);margin:auto}
+header,nav,footer,.brand,.cta,.actions,.modes{display:flex;align-items:center}
+header,footer{justify-content:space-between}
+header{height:88px}
+.brand{gap:9px;font-weight:680;letter-spacing:-.55px;font-size:23px;text-decoration:none}
+.brand img{width:47px;height:47px}
+nav{gap:30px;font-size:15px;font-weight:550}
+nav a{text-decoration:none}
+nav a:last-child{border:1px solid #11224040;border-radius:24px;padding:8px 14px}
+.sky{background:radial-gradient(ellipse 60% 75% at 85% 47%,#98edff 2%,transparent 74%),linear-gradient(125deg,#f9fbff 23%,#e0e7ff 62%,#adb1fc);position:relative;isolation:isolate;overflow:hidden}
+.sky:before{content:"";position:absolute;inset:0;background:url(wave.svg) bottom center/100% 95% no-repeat;z-index:-1}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:clamp(40px,6vw,100px) 0 94px;gap:25px}
+h1{font-size:clamp(56px,6.45vw,88px);line-height:1.01;letter-spacing:-.048em;font-weight:660}
+:lang(tr) h1{font-size:clamp(50px,5.55vw,74px)}
+.lead{font-size:clamp(18px,1.55vw,22px);line-height:1.55;color:#344668;max-width:460px;margin:26px 0 30px;letter-spacing:-.018em}
+.actions{gap:20px;flex-wrap:wrap}
+.cta{gap:10px;padding:17px 23px;border-radius:32px;background:#111c40;color:white;text-decoration:none;font-weight:600;box-shadow:0 5px 14px #2631701a}
+.cta:hover{background:#363896;color:white}
+.actions>a+ a{font-size:15px;font-weight:550}
+.note{font-size:14px;line-height:1.65;margin-top:19px;color:#394860}
+figure{display:grid;justify-items:center;gap:26px}
+.ring{position:relative;width:min(32vw,395px);aspect-ratio:1;filter:drop-shadow(0 26px 23px #1823634d)}
+.ring img{width:100%;height:100%;display:block}
+.ring button{position:absolute;width:23%;height:23%;border:0;background:transparent;border-radius:50%;cursor:pointer;transform:translate(-50%,-50%)}
+.modes{padding:5px;border-radius:30px;background:#ffffffbb;box-shadow:0 4px 18px #1a237014;flex-wrap:wrap;justify-content:center}
+.modes button{cursor:pointer;border:0;background:transparent;color:inherit;font-size:14px;font-family:inherit;font-weight:550;padding:11px 14px;border-radius:30px}
+.modes button:hover{background:#e2e7ff}
+.modes [aria-pressed=true],.modes [aria-pressed=true]:hover{background:#24316a;color:white}
+:focus-visible{outline:3px solid #4167ff;outline-offset:4px}
+.ring :focus-visible{outline-color:#90f8ff}
+figcaption{font-size:14px;color:#152049;text-align:center}
+section.wrap{padding:76px 0;display:grid;grid-template-columns:40% 1fr;gap:42px}
+h2{font-size:clamp(36px,3.6vw,56px);letter-spacing:-.05em;line-height:1.07;font-weight:620}
+kbd{display:inline-block;font-size:18px;font-family:inherit;border:1px solid #bec7db;border-bottom-width:4px;border-radius:9px;background:white;padding:9px 16px;margin:24px 5px 0 0}
+details{border-bottom:1px solid #d1daec;padding:20px 0;line-height:1.6}
+details:first-child{padding-top:0}
+summary{cursor:pointer;list-style:none;font-size:21px;letter-spacing:-.025em;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right}
+details[open] summary:after{content:"−"}
+details p{padding:12px 25px 0 0;color:#435374;font-size:17px}
+footer{border-top:1px solid #d1daec;padding:30px 0 48px;gap:20px;flex-wrap:wrap;font-size:15px}
+@media(max-width:940px){.hero{grid-template-columns:1fr;gap:44px;padding:38px 0 55px;text-align:center}.lead{margin:22px auto}.actions{justify-content:center}.ring{width:min(72vw,360px)}.sky:before{background-size:175% 63%;background-position:80% bottom}.sky{background:linear-gradient(#fbfcff 15%,#d8e6ff 53%,#a5c9ff)}section.wrap{grid-template-columns:1fr;padding:55px 0}header{height:76px}}
+@media(max-width:610px){nav{gap:14px;font-size:14px}nav a:first-child{display:none}.brand{font-size:19px;gap:5px}.brand img{width:38px;height:38px}.hero{padding-top:24px}h1,:lang(tr) h1{font-size:clamp(39px,10.8vw,60px)}.modes button{font-size:12px;padding:10px 2.1vw}.wrap{width:91%}.note{font-size:13px}.actions{gap:14px}.cta{padding:15px 19px}figure{gap:20px}footer{justify-content:center}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
