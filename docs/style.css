@@ -48,3 +48,6 @@ footer{border-top:1px solid #d1daec;padding:30px 0 48px;gap:20px;flex-wrap:wrap;
 @media(max-width:940px){.hero{grid-template-columns:1fr;gap:44px;padding:38px 0 55px;text-align:center}.lead{margin:22px auto}.actions{justify-content:center}.ring{width:min(72vw,360px)}.sky:before{background-size:175% 63%;background-position:80% bottom}.sky{background:linear-gradient(#fbfcff 15%,#d8e6ff 53%,#a5c9ff)}section.wrap{grid-template-columns:1fr;padding:55px 0}header{height:76px}}
 @media(max-width:610px){nav{gap:14px;font-size:14px}nav a:first-child{display:none}.brand{font-size:19px;gap:5px}.brand img{width:38px;height:38px}.hero{padding-top:24px}h1,:lang(tr) h1{font-size:clamp(39px,10.8vw,60px)}.modes button{font-size:12px;padding:10px 2.1vw}.wrap{width:91%}.note{font-size:13px}.actions{gap:14px}.cta{padding:15px 19px}figure{gap:20px}footer{justify-content:center}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+#launch{scroll-margin-top:24px}
+.note{max-width:460px}
+@media(max-width:940px){.note{margin-inline:auto}}

@@ -1,20 +1,41 @@
 [![Orvia Ring](docs/img/banner-tr.png)](https://inflametr.github.io/OrviaRing/tr.html)
 
+<p align="center">
+  <strong><a href="https://inflametr.github.io/OrviaRing/tr.html">Etkileşimli demo</a></strong> &nbsp; · &nbsp;
+  <a href="README.md">English</a> &nbsp; · &nbsp;
+  <a href="PRIVACY.md">Gizlilik ve izinler</a> &nbsp; · &nbsp;
+  <a href="https://github.com/InFlameTr/OrviaRing/issues/new/choose">Geri bildirim</a>
+</p>
+
 # Orvia Ring
 
-**[Beş tasarımı dene](https://inflametr.github.io/OrviaRing/tr.html)** · [Geri bildirim](https://github.com/InFlameTr/OrviaRing/issues/new/choose) · [English](README.md) · [Gizlilik ve izinler](PRIVACY.md)
+**macOS için halka biçiminde kısayol menüsü**
 
-**Option + Space** tuşlarını basılı tut, imleci kısayola yönelt ve Space’i bırak. Tıklayarak seçmek için kısa bas. Escape ile iptal edebilirsin.
+**Option + Space** tuşlarını basılı tut, imleci kısayola yönelt ve Space’i bırak. Tıklayarak seçmek için kısa bas. Escape ile iptal et.
 
-**[1.9.1 Beta 1 paketini indir](https://github.com/InFlameTr/OrviaRing/releases/download/v1.9.1-beta.1/OrviaRing-1.9.1-Beta1-36-arm64.dmg)** · [Sürüm notları](https://github.com/InFlameTr/OrviaRing/releases/tag/v1.9.1-beta.1) · Apple Silicon (M serisi), macOS 14 ve üzeri. Intel ve Windows desteklenmiyor.
+## İndir
 
-Bu test paketi ad hoc imzalıdır. Apple tarafından doğrulanmış bir geliştirici kimliği veya noter onayı yoktur. macOS ilk açılışı engelleyebilir. [Apple güvenlik bilgileri](https://support.apple.com/tr-tr/102445)
+| Platform | Gereksinimler | Durum |
+| --- | --- | --- |
+| macOS | Apple Silicon · macOS 14+ | **[Beta 1’i indir](https://github.com/InFlameTr/OrviaRing/releases/download/v1.9.1-beta.1/OrviaRing-1.9.1-Beta1-36-arm64.dmg)** · 2.4 MB |
+| Windows | — | Geliştiriliyor |
+
+[1.9.1 Beta 1 · Sürüm notları](https://github.com/InFlameTr/OrviaRing/releases/tag/v1.9.1-beta.1) · [SHA-256](https://github.com/InFlameTr/OrviaRing/releases/download/v1.9.1-beta.1/OrviaRing-1.9.1-Beta1-36-arm64.dmg.sha256)
+
+> [!IMPORTANT]
+> Orvia Ring hâlâ geliştiriliyor. Bu beta ad hoc imzalıdır. Apple geliştirici kimliğini doğrulamadı ve uygulamaya noter onayı vermedi. Bu nedenle macOS ilk açılışı engelleyebilir. [İlk açılış yardımı](#launch)
+
+## Beş tasarımı keşfet
+
+Tarayıcıda denemek için bir halkaya tıkla. Varsayılan tasarım Classic.
 
 Classic | Minimal | Floating | Outline | Glass
 :---: | :---: | :---: | :---: | :---:
-[![Classic](docs/img/Classic-0.webp)](https://inflametr.github.io/OrviaRing/tr.html?style=Classic) | [![Minimal](docs/img/Minimal-0.webp)](https://inflametr.github.io/OrviaRing/tr.html?style=Minimal) | [![Floating](docs/img/Floating-0.webp)](https://inflametr.github.io/OrviaRing/tr.html?style=Floating) | [![Outline](docs/img/Outline-0.webp)](https://inflametr.github.io/OrviaRing/tr.html?style=Outline) | [![Glass](docs/img/Glass-0.webp)](https://inflametr.github.io/OrviaRing/tr.html?style=Glass)
+[![Classic](docs/img/v2/Classic-0.webp)](https://inflametr.github.io/OrviaRing/tr.html?style=Classic) | [![Minimal](docs/img/v2/Minimal-0.webp)](https://inflametr.github.io/OrviaRing/tr.html?style=Minimal) | [![Floating](docs/img/v2/Floating-0.webp)](https://inflametr.github.io/OrviaRing/tr.html?style=Floating) | [![Outline](docs/img/v2/Outline-0.webp)](https://inflametr.github.io/OrviaRing/tr.html?style=Outline) | [![Glass](docs/img/v2/Glass-0.webp)](https://inflametr.github.io/OrviaRing/tr.html?style=Glass)
 
-## Halkayı düzenle
+## Halkanı düzenle
+
+Güncellemeden önce ayarlarını yedekle. DMG’yi aç, Orvia Ring’i Uygulamalar’a sürükle ve disk görüntüsünü çıkar. Kurduğun kopyayı çalıştırıp menü çubuğundan Ayarlar’ı aç ve ilk kısayolunu ata.
 
 | Ayar | Kullanım |
 | --- | --- |
@@ -24,8 +45,20 @@ Classic | Minimal | Floating | Outline | Glass
 | Profiller | Elle veya etkin uygulamaya göre halka değiştir. Profil geçişi uygulama başlatmaz. |
 | Görünüm | Classic, Minimal, Floating, Outline ve Glass tasarımlarını önizle. Varsayılan tasarım Classic. |
 
-## İlk kullanım
+<a id="launch"></a>
+## İlk açılış yardımı
 
-Releases bölümünden DMG dosyasını indir. Paketi açıp Orvia Ring’i Uygulamalar klasörüne sürükle. Uygulamayı oradan başlatıp menü çubuğundan Ayarlar’ı aç. İlk denemede tek bir uygulama kısayolu ata. Güncellemeden veya düzen içe aktarmadan önce yedek al.
+İndirme kaynağına güveniyorsan ve uyarı geliştiricinin veya uygulamanın doğrulanamamasıyla ilgiliyse uygulamayı bir kez açmayı dene. Ardından **Sistem Ayarları → Gizlilik ve Güvenlik → Yine de Aç** seçeneği görünüyorsa yalnızca Orvia Ring için onay verebilirsin.
 
-Halka açılmıyorsa tetikleyicinin başka bir kısayolla çakışıp çakışmadığını kontrol et. Klavye ve pencere işlemleri için [izinleri incele](PRIVACY.md). Hata bildirirken macOS sürümünü ve sorunu tekrarlama adımlarını yaz. Özel adresleri, dosya yollarını ve kişisel görüntüleri paylaşma.
+> [!WARNING]
+> Zararlı yazılım veya hasarlı uygulama uyarısı alırsan devam etme. Sistem korumalarını açık tut. [Apple güvenlik rehberi](https://support.apple.com/tr-tr/102445)
+
+## Windows geliştirmesi
+
+Windows sürümü erken geliştirme aşamasında. Halka seçim prototipi test ediliyor. Henüz indirilebilir bir Windows paketi yok.
+
+## Teste katkıda bulun
+
+Mac çipini, macOS sürümünü, denediğin adımları ve varsa uyarı metnini yaz. Yedeklerini ve kişisel dosya yollarını paylaşma.
+
+[Hata bildir](https://github.com/InFlameTr/OrviaRing/issues/new?template=bug.md) · [Özellik öner](https://github.com/InFlameTr/OrviaRing/issues/new?template=idea.md)

@@ -4,7 +4,7 @@ const apps=['Safari','Terminal','Notes','Finder','Calendar','Mail','Photos','Mus
 let style='Classic', selected=0;
 function show(name,i){
   style=name; selected=i;
-  image.src='img/'+name+'-'+i+'.webp';
+  image.src='img/v2/'+name+'-'+i+'.webp';
   image.alt=name+' · '+apps[i];
   modes.forEach(b=>b.setAttribute('aria-pressed',b.textContent===name));
   ring.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
@@ -20,3 +20,11 @@ apps.forEach((app,i)=>{
 });
 const requested=new URLSearchParams(location.search).get('style');
 show(modes.some(b=>b.textContent===requested)?requested:style,selected);
+
+const launchHelp=document.getElementById('launch');
+function revealHelp(){
+  if(location.hash==='#launch') launchHelp.open=true;
+}
+window.addEventListener('hashchange',revealHelp);
+document.querySelector('a[href="#launch"]').addEventListener('click',()=>{launchHelp.open=true});
+revealHelp();
