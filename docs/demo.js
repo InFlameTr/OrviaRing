@@ -4,7 +4,7 @@ const apps=['Safari','Terminal','Notes','Finder','Calendar','Mail','Photos','Mus
 let style='Classic', selected=0;
 function show(name,i){
   style=name; selected=i;
-  image.src='img/v2/'+name+'-'+i+'.webp';
+  image.src='img/v3/'+name.replaceAll(' ','')+'-'+i+'.webp';
   image.alt=name+' · '+apps[i];
   modes.forEach(b=>b.setAttribute('aria-pressed',b.textContent===name));
   ring.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
