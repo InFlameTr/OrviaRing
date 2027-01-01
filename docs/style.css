@@ -51,18 +51,7 @@ footer{border-top:1px solid #d1daec;padding:30px 0 48px;gap:20px;flex-wrap:wrap;
 #launch{scroll-margin-top:24px}
 .note{max-width:460px}
 @media(max-width:940px){.note{margin-inline:auto}}
-.actions .win-jump{border:1px solid #111c4055;background:#ffffff80;color:#111c40;box-shadow:none}
-.actions .win-jump:hover{background:white;color:#363896}
-#windows{border-bottom:1px solid #d1daec;align-items:start}
-.win-version{display:inline-block;color:#4435aa;font-weight:600;margin-bottom:16px}
-#windows h2{margin-bottom:18px}
-.win-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;border-bottom:1px solid #d1daec}
-.win-row:first-child{padding-top:0}
-.win-row strong{font-size:19px;letter-spacing:-.02em}
-.win-row small{display:block;margin-top:7px;color:#435374}
-.win-row .cta{justify-content:center;min-width:176px}
-.win-help{line-height:1.65;color:#344668;margin-top:20px}
-@media(max-width:610px){#windows{gap:25px}.win-row .cta{font-size:14px;min-width:0;padding:14px;white-space:nowrap}.win-row strong{font-size:16px}.win-row small{font-size:12px}.actions .cta{justify-content:center;width:min(100%,280px)}}
+@media(max-width:610px){.actions .cta{justify-content:center;width:min(100%,280px)}}
 
 .modes{max-width:465px;border-radius:22px}
 .modes button{padding:10px 12px}
